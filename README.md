@@ -10,7 +10,7 @@ This repository provides a fine-tuned **MACE-OFF24(m)** machine-learned interato
 
 ## Method & Dataset
 * **Base Model:** `MACE-OFF24(m)` [1].
-* **Decoupled Dispersion Strategy:** Reference AIMD trajectories were generated at the $\omega\text{B97X-D3/6-311G}^{**}$ level (Gaussian 16 / ASE). Configurations were recalculated without dispersion ($\omega\text{B97X/6-311G}^{**}$) for fine-tuning, and the analytical D3 dispersion correction is recombined at runtime.
+* **Decoupled Dispersion Strategy:** Reference AIMD trajectories were generated at the WB97X-D3/6-311G level (Gaussian 16 / ASE). Configurations were recalculated without dispersion WB97X/6-311G for fine-tuning, and the analytical D3 dispersion correction is recombined at runtime.
 * **Training Data (46,000 frames; 80/20 train/validation split):**
   * 1,000 frames — Benzene monomer ZPE Wigner ensemble (Newton-X)
   * 4,000 frames — Benzene monomer AIMD ($1500\text{ K}$, $2000\text{ K}$)
