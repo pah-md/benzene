@@ -18,7 +18,7 @@ This repository provides a fine-tuned **MACE-OFF24(m)** machine-learned interato
 
 ## Key Benchmarks
 * **Validation Accuracy:** Energy RMSE of $0.2\text{ meV/atom}$ and force RMSE of $3.4\text{ meV/\AA}$ ($<0.2\%$ relative error).
-* **Vibrational Modes:** Relative frequency errors suppressed below $0.40\%$ across combustion-relevant modes (up to $1700\text{ cm}^{-1}$).
+* **Vibrational Modes:** Relative frequency errors suppressed below 0.40% across combustion-relevant modes; mass-weighted eigenvector relative RMSE is bound under 4%.  
 * **Unseen $1500\text{ K}$ Pairwise Collision ($2\text{ ps}$, 20,000 steps):** Energy RMSE of $13.4\text{ meV}$, force RMSE of $15.1\text{ meV/\AA}$, structural RMSD of $0.02\text{ \AA}$ per atom per 1,000 steps, and relative total energy drift $< 10^{-7}$.
 
 ## References
